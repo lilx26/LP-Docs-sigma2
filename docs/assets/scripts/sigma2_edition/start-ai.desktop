@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=🔮 Start AI Assistant
+Comment=Start OVMS and OpenClaw, then open the Dashboard
+Exec=sh -c "cd && exec ./start-ai.sh"
+Icon=utilities-terminal
+Type=Application
+Terminal=true

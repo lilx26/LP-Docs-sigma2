@@ -69,7 +69,9 @@ The cooling fan, a 1TB NVMe SSD and the RTC battery are already assembled on the
 
 The LattePanda Sigma 2 comes with a complete local AI environment pre-installed on the SSD — including GPU/NPU drivers, OVMS (OpenVINO Model Server), the OpenClaw AI agent, and local AI models.
 
-Once the system boots up, head over to the [**Local AI Quick Start**](local_ai_getting_started.md) chapter to launch the local inference service and run your first on-device AI agent — no cloud API required.
+To start the pre-installed local model and AI assistant, see [Pre-installed AI](local_ai_getting_started.md).
+
+For more options, see [Other AI Agents](local_ai_agents.md) or [Ollama iGPU Acceleration](local_ai_ollama.md).
 
 ## Installing a Different Operating System
 

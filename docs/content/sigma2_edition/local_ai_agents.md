@@ -343,9 +343,9 @@ Tested with version **2.61.0**.
 
 ## Stopping the Service
 
-Exit the agent first. When no application needs the local model, double-click **💤 Stop AI Assistant** to stop OVMS and the pre-installed OpenClaw Gateway.
+Exiting an agent leaves the local model service running. When you no longer need it, double-click **💤 Stop AI Assistant**.
 
-To restart OVMS, double-click **🔮 Start OVMS API**.
+To start the model service again, double-click **🔮 Start OVMS API**.
 
 ## Troubleshooting
 

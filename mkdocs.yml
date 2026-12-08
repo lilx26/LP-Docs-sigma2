@@ -248,7 +248,10 @@ nav:
       - Initial Setup: content/sigma2_edition/getting_started.md
       - Local AI Quick Start:
         - Pre-installed AI: content/sigma2_edition/local_ai_getting_started.md
+        - Local OVMS Deployment: content/sigma2_edition/local_ai_ovms.md
+        - OpenClaw Setup: content/sigma2_edition/local_ai_openclaw.md
         - Other AI Agents: content/sigma2_edition/local_ai_agents.md
+        - Ollama iGPU Acceleration: content/sigma2_edition/local_ai_ollama.md
       - Power Options: content/sigma2_edition/powering.md
       - Display Connections: content/sigma2_edition/touch_and_display.md
       - Multiple OS Support:

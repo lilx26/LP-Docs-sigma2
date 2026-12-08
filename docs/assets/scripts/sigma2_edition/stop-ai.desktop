@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=💤 Stop AI Assistant
+Comment=Stop the managed OpenClaw Gateway and OVMS processes
+Exec=sh -c "cd && exec ./stop-ai.sh"
+Icon=utilities-terminal
+Type=Application
+Terminal=true

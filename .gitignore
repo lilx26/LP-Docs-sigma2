@@ -2,3 +2,8 @@
 .DS_Store
 site/
 analytics
+/1126/
+/start-ai.sh
+/stop-ai.sh
+/start-ai.desktop
+/stop-ai.desktop
